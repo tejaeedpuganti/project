@@ -1,0 +1,33 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #f3f3f3;
+}
+
+#game-container {
+  position: relative;
+  display: inline-block;
+}
+
+#board {
+  width: 500px;
+  height: 500px;
+}
+
+.token {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+#p1 { background: red; }
+#p2 { background: blue; }
+#p3 { background: green; }
+#p4 { background: purple; }
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 18px;
+}
